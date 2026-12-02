@@ -1,15 +1,15 @@
 {
-  "total_return_pct": 781.88,
-  "cagr_pct": 27.83,
-  "sharpe_ratio": 0.7,
+  "total_return_pct": 684.64,
+  "cagr_pct": 25.91,
+  "sharpe_ratio": 0.68,
   "max_drawdown_pct": 73.9,
-  "final_value": 881879.26,
-  "current_value": 881879.26,
-  "btc_bah_pct": 422.37,
-  "n_weeks": 461,
-  "n_weeks_crypto": 245,
+  "final_value": 784641.96,
+  "current_value": 784641.96,
+  "btc_bah_pct": 301.77,
+  "n_weeks": 465,
+  "n_weeks_crypto": 246,
   "n_weeks_paxg": 90,
-  "n_weeks_usdt": 126,
+  "n_weeks_usdt": 129,
   "equity_curve": [
     {
       "date": "2018-01-05",
@@ -5343,7 +5343,47 @@
     },
     {
       "date": "2026-10-30",
-      "value": 881879.26,
+      "value": 915056.91,
+      "btc_signal": "BUY",
+      "paxg_signal": "SELL",
+      "defensive": null,
+      "buy_tickers": [
+        "BTC",
+        "ETH",
+        "XRP"
+      ],
+      "cash_pct": 0.0
+    },
+    {
+      "date": "2026-11-06",
+      "value": 784641.96,
+      "btc_signal": "SELL",
+      "paxg_signal": "SELL",
+      "defensive": null,
+      "buy_tickers": [],
+      "cash_pct": 100.0
+    },
+    {
+      "date": "2026-11-13",
+      "value": 784641.96,
+      "btc_signal": "SELL",
+      "paxg_signal": "SELL",
+      "defensive": null,
+      "buy_tickers": [],
+      "cash_pct": 100.0
+    },
+    {
+      "date": "2026-11-20",
+      "value": 784641.96,
+      "btc_signal": "SELL",
+      "paxg_signal": "SELL",
+      "defensive": null,
+      "buy_tickers": [],
+      "cash_pct": 100.0
+    },
+    {
+      "date": "2026-11-27",
+      "value": 784641.96,
       "btc_signal": "SELL",
       "paxg_signal": "SELL",
       "defensive": null,
@@ -9699,19 +9739,52 @@
     },
     {
       "date": "2026-10-30",
+      "action": "BUY",
+      "ticker": "ETH",
+      "price": 2423.16,
+      "shares": 125.876529,
+      "value": 305018.97,
+      "weight": 33.33,
+      "signal": "BUY"
+    },
+    {
+      "date": "2026-11-06",
       "action": "SELL",
       "ticker": "BTC",
-      "price": 78028.8,
-      "value": 445077.26,
+      "price": 73928.4,
+      "value": 280324.96,
       "reason": "Signal SELL or universe exit"
     },
     {
-      "date": "2026-10-30",
+      "date": "2026-11-06",
+      "action": "SELL",
+      "ticker": "ETH",
+      "price": 2053.48,
+      "value": 258484.93,
+      "reason": "Signal SELL or universe exit"
+    },
+    {
+      "date": "2026-11-06",
       "action": "SELL",
       "ticker": "XRP",
-      "price": 1.2486,
-      "value": 436802.0,
+      "price": 1.051,
+      "value": 245832.06,
       "reason": "Signal SELL or universe exit"
+    },
+    {
+      "date": "2026-11-13",
+      "action": "HOLD",
+      "note": "No changes \u2014 100% USDT"
+    },
+    {
+      "date": "2026-11-20",
+      "action": "HOLD",
+      "note": "No changes \u2014 100% USDT"
+    },
+    {
+      "date": "2026-11-27",
+      "action": "HOLD",
+      "note": "No changes \u2014 100% USDT"
     }
   ],
   "current_signals": {
@@ -9722,18 +9795,18 @@
     "DOGE": "SELL",
     "PAXG": "SELL"
   },
-  "total_return_dollar": 781879.26,
+  "total_return_dollar": 684641.96,
   "n_buy_stocks": 0,
   "n_universe": 5,
   "starting_capital": 100000.0,
   "timeframe": "weekly",
-  "return_1y": 8.57,
-  "return_3y": 238.02,
-  "return_5y": 21.38,
+  "return_1y": -8.97,
+  "return_3y": 138.64,
+  "return_5y": 28.72,
   "return_10y": null,
-  "bah_return_1y": -24.9,
-  "bah_return_3y": 120.16,
-  "bah_return_5y": 23.97,
-  "bah_return_10y": 10345.62,
+  "bah_return_1y": -35.78,
+  "bah_return_3y": 37.14,
+  "bah_return_5y": 18.81,
+  "bah_return_10y": 7745.03,
   "current_holdings": []
 }
