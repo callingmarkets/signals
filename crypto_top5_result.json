@@ -5,7 +5,7 @@
   "max_drawdown_pct": 73.9,
   "final_value": 784641.96,
   "current_value": 784641.96,
-  "btc_bah_pct": 301.77,
+  "btc_bah_pct": 301.78,
   "n_weeks": 465,
   "n_weeks_crypto": 246,
   "n_weeks_paxg": 90,
@@ -9807,6 +9807,6 @@
   "bah_return_1y": -35.78,
   "bah_return_3y": 37.14,
   "bah_return_5y": 18.81,
-  "bah_return_10y": 7745.03,
+  "bah_return_10y": 7745.2,
   "current_holdings": []
 }
