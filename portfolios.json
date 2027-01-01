@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T18:01:56.626847+00:00",
+  "generated": "2027-01-01T18:44:45.145157+00:00",
   "portfolios": [
     {
       "id": "btc-long-only",
@@ -80965,7 +80965,7 @@
       "max_drawdown_pct": 73.9,
       "final_value": 784641.96,
       "current_value": 784641.96,
-      "btc_bah_pct": 228.91,
+      "btc_bah_pct": 228.08,
       "n_weeks": 470,
       "n_weeks_crypto": 246,
       "n_weeks_paxg": 90,
@@ -90834,10 +90834,10 @@
       "return_3y": 136.42,
       "return_5y": 28.39,
       "return_10y": null,
-      "bah_return_1y": -43.85,
-      "bah_return_3y": 14.66,
-      "bah_return_5y": 13.18,
-      "bah_return_10y": 4235.61,
+      "bah_return_1y": -43.99,
+      "bah_return_3y": 14.37,
+      "bah_return_5y": 12.89,
+      "bah_return_10y": 4224.63,
       "current_holdings": []
     }
   ]
